@@ -5,7 +5,7 @@ AI career guide for Class 10 students in India. Take a short assessment, compare
 > A starting point, not a decision. Students can explore any path.
 
 ## Live app
-https://PASTE-YOUR-LIVE-LINK-HERE
+https://pathcraft-5773.ai.studio
 
 ## The problem
 After Class 10, students choose a stream with little guidance. Eight questions can't decide anyone's future, so PathCraft offers routes to explore and compare, not a verdict.
