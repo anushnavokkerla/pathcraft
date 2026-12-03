@@ -32,6 +32,13 @@ After Class 10, students choose a stream with little guidance. Eight questions c
 2. Copy `.env.example` to `.env` and add your own Gemini API key (never commit it)
 3. Start the app: `npm run dev`
 
+## Testing
+Tests use Vitest and mock the Gemini API, so no API key is needed.
+
+`npm test`
+
+They cover input validation, JSON parsing (including code-fenced replies), safe defaults, the weekly plan adapting to ticked milestones, the compare feature, error handling for every API route and the quiz screen (welcome, questions, loading, error and results states).
+
 ## Note
 PathCraft is guidance to explore options. Students should verify exams, dates and eligibility on official websites.
 
