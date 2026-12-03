@@ -1,0 +1,268 @@
+import type { QuizQuestion } from '../types/pathpilot.ts';
+
+export const QUIZ_QUESTIONS: QuizQuestion[] = [
+  {
+    id: 'q1-maths',
+    emoji: '🧮',
+    dimension: 'Maths & Logic',
+    prompt: 'When you spot a tricky maths puzzle, what do you do?',
+    helperText: 'Think about Class 10 algebra or brainteasers.',
+    options: [
+      {
+        id: 'q1-a',
+        emoji: '🧩',
+        label: 'Crack the pattern step by step',
+        detail: 'Strong numerical and logical reasoning',
+      },
+      {
+        id: 'q1-b',
+        emoji: '💰',
+        label: 'Prefer real numbers like budgets or scores',
+        detail: 'Likes applied financial and practical maths',
+      },
+      {
+        id: 'q1-c',
+        emoji: '📐',
+        label: 'Love visual puzzles, sketches, or 3D shapes',
+        detail: 'Stronger in visual-spatial thinking',
+      },
+      {
+        id: 'q1-d',
+        emoji: '💬',
+        label: 'Do exam prep, then enjoy reading or debates',
+        detail: 'Prefers verbal and social subjects',
+      },
+    ],
+  },
+  {
+    id: 'q2-science',
+    emoji: '🔬',
+    dimension: 'Science & Inquiry',
+    prompt: 'Which science topic made you curious outside school?',
+    helperText: 'Pick what sparked your curiosity most.',
+    options: [
+      {
+        id: 'q2-a',
+        emoji: '⚡',
+        label: 'Electricity, space, machines, or computers',
+        detail: 'Drawn to physics and computing systems',
+      },
+      {
+        id: 'q2-b',
+        emoji: '🧬',
+        label: 'Human body, genetics, or how medicines heal',
+        detail: 'Drawn to biology and healthcare',
+      },
+      {
+        id: 'q2-c',
+        emoji: '🌱',
+        label: 'Climate, psychology, or how societies work',
+        detail: 'Drawn to environmental or social sciences',
+      },
+      {
+        id: 'q2-d',
+        emoji: '📈',
+        label: 'Business, law, media, or art excite me more',
+        detail: 'Leans toward commerce, humanities, or design',
+      },
+    ],
+  },
+  {
+    id: 'q3-creativity',
+    emoji: '🎨',
+    dimension: 'Creativity & Design',
+    prompt: 'With total freedom for a school project, what would you build?',
+    helperText: 'Imagine having one week to create anything.',
+    options: [
+      {
+        id: 'q3-a',
+        emoji: '🤖',
+        label: 'An app prototype or working smart gadget',
+        detail: 'Technical invention and product creation',
+      },
+      {
+        id: 'q3-b',
+        emoji: '🎬',
+        label: 'A short film, poster series, or design brand',
+        detail: 'Visual storytelling and media design',
+      },
+      {
+        id: 'q3-c',
+        emoji: '🛍️',
+        label: 'A mini startup stall with pricing and pitch',
+        detail: 'Entrepreneurial and commercial creativity',
+      },
+      {
+        id: 'q3-d',
+        emoji: '🎙️',
+        label: 'A debate, podcast, or community survey',
+        detail: 'Expressive communication and social insight',
+      },
+    ],
+  },
+  {
+    id: 'q4-people',
+    emoji: '🤝',
+    dimension: 'People & Leadership',
+    prompt: 'In a 4-person group project, what is your natural role?',
+    helperText: 'Pick the role classmates count on you for.',
+    options: [
+      {
+        id: 'q4-a',
+        emoji: '📣',
+        label: 'Organize the plan and present to class',
+        detail: 'Natural coordinator and speaker',
+      },
+      {
+        id: 'q4-b',
+        emoji: '💛',
+        label: 'Listen, guide teammates, and solve conflicts',
+        detail: 'High empathy and people skills',
+      },
+      {
+        id: 'q4-c',
+        emoji: '💻',
+        label: 'Build the core model, code, or data charts',
+        detail: 'Deep technical specialist',
+      },
+      {
+        id: 'q4-d',
+        emoji: '✨',
+        label: 'Design crisp slides and memorable visuals',
+        detail: 'Creative synthesizer and communicator',
+      },
+    ],
+  },
+  {
+    id: 'q5-handson',
+    emoji: '🛠️',
+    dimension: 'Hands-On & Practical',
+    prompt: 'How do you feel about tools, hardware, or labs?',
+    helperText: 'Think about tinkering, labs, or crafting.',
+    options: [
+      {
+        id: 'q5-a',
+        emoji: '🔧',
+        label: 'Love wiring, repairing, and building prototypes',
+        detail: 'High hands-on engineering and polytechnic fit',
+      },
+      {
+        id: 'q5-b',
+        emoji: '🧪',
+        label: 'Enjoy careful lab experiments and microscopes',
+        detail: 'Methodical clinical and lab precision',
+      },
+      {
+        id: 'q5-c',
+        emoji: '⌨️',
+        label: 'Prefer laptops, spreadsheets, writing, or code',
+        detail: 'Digital and analytical desk work',
+      },
+      {
+        id: 'q5-d',
+        emoji: '✏️',
+        label: 'Prefer sketching, crafting models, or styling',
+        detail: 'Hands-on visual and spatial design',
+      },
+    ],
+  },
+  {
+    id: 'q6-learning',
+    emoji: '📚',
+    dimension: 'Learning Style',
+    prompt: 'Which weekly study routine sounds most energizing?',
+    helperText: 'Think about what motivates you in Class 11.',
+    options: [
+      {
+        id: 'q6-a',
+        emoji: '🎯',
+        label: 'Solving physics, maths, or coding challenges',
+        detail: 'Thrives on analytical problem sets',
+      },
+      {
+        id: 'q6-b',
+        emoji: '🩺',
+        label: 'Studying life systems, diagrams, and cases',
+        detail: 'Thrives on conceptual biology and memory',
+      },
+      {
+        id: 'q6-c',
+        emoji: '📰',
+        label: 'Exploring markets, accounts, and world news',
+        detail: 'Thrives on economics and current affairs',
+      },
+      {
+        id: 'q6-d',
+        emoji: '⚡',
+        label: 'Fast skill workshops and practical projects',
+        detail: 'Prefers applied diploma or vocational learning',
+      },
+    ],
+  },
+  {
+    id: 'q7-challenge',
+    emoji: '🌍',
+    dimension: 'Problem Solving',
+    prompt: 'Your city wants cleaner streets and less traffic. Your role?',
+    helperText: 'Imagine joining a student task force.',
+    options: [
+      {
+        id: 'q7-a',
+        emoji: '🛰️',
+        label: 'Design smart sensors or AI traffic timing',
+        detail: 'Technology and engineering problem solver',
+      },
+      {
+        id: 'q7-b',
+        emoji: '🌿',
+        label: 'Test water quality and public health impact',
+        detail: 'Science, ecology, and health problem solver',
+      },
+      {
+        id: 'q7-c',
+        emoji: '⚖️',
+        label: 'Draft policy rules and interview citizens',
+        detail: 'Law, governance, and humanities focus',
+      },
+      {
+        id: 'q7-d',
+        emoji: '📊',
+        label: 'Plan budgets, funding, and city partnerships',
+        detail: 'Finance, economics, and management focus',
+      },
+    ],
+  },
+  {
+    id: 'q8-impact',
+    emoji: '🚀',
+    dimension: 'Future Impact',
+    prompt: 'In 5 years, which milestone would make you proudest?',
+    helperText: 'Picture your dream work day.',
+    options: [
+      {
+        id: 'q8-a',
+        emoji: '🛸',
+        label: 'Building tech products, clean energy, or apps',
+        detail: 'Aspires to STEM and tech innovation',
+      },
+      {
+        id: 'q8-b',
+        emoji: '❤️‍🩹',
+        label: 'Healing people in medicine or biotech research',
+        detail: 'Aspires to healthcare and life sciences',
+      },
+      {
+        id: 'q8-c',
+        emoji: '🏢',
+        label: 'Leading a startup or analyzing investments',
+        detail: 'Aspires to finance and entrepreneurship',
+      },
+      {
+        id: 'q8-d',
+        emoji: '🏛️',
+        label: 'Shaping law, culture, psychology, or design',
+        detail: 'Aspires to law, civil services, or creative leadership',
+      },
+    ],
+  },
+];

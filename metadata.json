@@ -1,0 +1,8 @@
+{
+  "name": "PathCraft",
+  "description": "AI career guide for students finishing Class 10 in India to discover streams, build a structured roadmap, and get weekly guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
